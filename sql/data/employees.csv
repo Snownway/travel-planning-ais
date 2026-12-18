@@ -1,0 +1,4 @@
+id,full_name,role,login,password_hash,is_active,created_by,created_at
+1,Соколова Марина Игоревна,Администратор,admin,pbkdf2_sha256$200000$7470141bb276df7af99ecb047cba215f$09aad98a710160f4de53da91040d0b7459aae9ba83530f040845d593847d75cc,true,,2026-08-01 09:00
+2,Петрова Анна Сергеевна,Администратор,petrova,pbkdf2_sha256$200000$6a2dd7fd231709092e92a77def39646e$957b077c383f5e02b5f624b27fd30f7f640d55e47b126a42a5df6fa298cc39ba,true,1,2026-08-04 09:00
+3,Белова Ирина Викторовна,Бухгалтер,buh,pbkdf2_sha256$200000$b671ad0e3960872f2491c92cbc4c36c6$522d79d0f1a1744e5ab46ce4b25fdfa693b96be4c3184f1ae72571cfd1b22a57,true,1,2026-08-06 09:00
